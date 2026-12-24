@@ -225,7 +225,7 @@ jobs:
     strategy:
       matrix:
         os: ["ubuntu-latest"]
-        python-version: ["3.10", "3.11", "3.12", "3.14"]
+        python-version: ["3.11", "3.12", "3.14"]
         twisted-version: ["25.5", "26.4"]
         tox-prefix: ["coverage"]
         tox-suffix: [""]
