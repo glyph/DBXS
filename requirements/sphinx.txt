@@ -22,7 +22,7 @@ cachecontrol==0.14.4
     # via
     #   cachecontrol
     #   pydoctor
-certifi==2026.7.22
+certifi==2026.11.20
     # via requests
 charset-normalizer==3.4.7
     # via requests
